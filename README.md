@@ -1,3 +1,9 @@
+<!-- deployment-links:begin -->
+[![Open Production](https://img.shields.io/badge/Production-111827?style=for-the-badge&logo=itchdotio)](https://dotanv.itch.io/kalmagmixer)
+
+No dedicated staging URL is currently documented.
+<!-- deployment-links:end -->
+
 <div align="center">
   <img src="./KalMagMixer-Icon.png" alt="KalMag Mixer Logo" width="280"/>
 </div>
